@@ -14,3 +14,5 @@ opkg install luci-app-ntpc luci-i18n-ntpc-zh-cn ntpclient
 opkg update
 opkg install luci-app-ntpc ntpclient
   ```
+
+6. 浏览器打开http://192.168.100.1 登录后到 系统->时间同步 中查看
