@@ -1,4 +1,4 @@
- #H618C 串口刷机指南
+#H618C 串口刷机指南
 
 ## 0. 硬件信息：
   - BCM6359KFBG+BCM5325EKQMG+BCM4318KFBG+M13S2561616A+S29GL128P10TF
@@ -94,7 +94,3 @@ mtd3: 00ae0000 00020000 "rootfs_data"
 mtd4: 00fc0000 00020000 "linux"
 mtd5: 00020000 00020000 "nvram"
 ```
-
-PCB布局:
-
-![PCB布局](https://img.pconline.com.cn/images/upload/upc/tx/itbbs/1110/28/c0/9422963_1319731464677_1024x1024.jpg)
