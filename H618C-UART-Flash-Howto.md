@@ -4,6 +4,7 @@
   - BCM6359KFBG+BCM5325EKQMG+BCM4318KFBG+M13S2561616A+S29GL128P10TF
   - CFE版本:电信的1.0.37-10.3
   - 接口：1USB(还有一个PCB有预留口)+3LAN口+1WAN口+iTV+VoIP 按钮有WLAN+RESET+WPS
+
 ## 1. 准备工作：
   - 硬件准备：USB转TTL转接板，建议用PL2303或者CP2102系列
   - 软件准备Windows安装putty，Linux/OSX安装screen,并且搞清楚如何连接串口
