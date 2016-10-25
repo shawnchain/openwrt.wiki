@@ -35,7 +35,7 @@ Linux:
   - 浏览器中打开192.168.1.1 即可看到刷机界面
   - 用户名密码 telecomadmin/telecomadmin
   - 选择固件上传: (openwrt-15.05.1/brcm63xx/rg100a)
-  - 仔细观察串口终端输出中包含字符串，如果不是，请立即断电，重复上面步骤再刷即可。
+  - 仔细观察串口终端输出字符串,包含如下的内容（0xbe020000），如果不是，请立即断电，重复上面步骤再刷即可。
 ```
 Flashing root file system and kernel at 0xbe020000
 ```
